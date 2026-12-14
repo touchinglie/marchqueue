@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,8 +8,10 @@ version = "0.1.0"
 description = "Unbounded FIFO multi-process/thread task queue with automatic retries."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "LICENSE" }
+license = "GPL-2.0-only"
+license-files = ["LICENSE"]
 authors = [
+    { name = "touchinglie", email = "touchlifexie@foxmail.com" },
     { name = "marchqueue contributors" },
 ]
 keywords = ["task-queue", "multiprocessing", "threading", "retry"]
@@ -28,9 +30,6 @@ classifiers = [
 Homepage = "https://github.com/touchinglie/marchqueue"
 Repository = "https://github.com/touchinglie/marchqueue.git"
 Issues = "https://github.com/touchinglie/marchqueue/issues"
-
-[tool.setuptools]
-license-files = ["LICENSE"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,2 +1,5 @@
 src/marchqueue.egg-info/
+localtest/
 *.pyc
+.vscode/
+dist/
