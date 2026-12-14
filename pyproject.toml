@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marchqueue"
+version = "0.1.0"
+description = "Unbounded FIFO multi-process/thread task queue with automatic retries."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "LICENSE" }
+authors = [
+    { name = "marchqueue contributors" },
+]
+keywords = ["task-queue", "multiprocessing", "threading", "retry"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/你的用户名/marchqueue"
+Repository = "https://github.com/你的用户名/marchqueue.git"
+Issues = "https://github.com/你的用户名/marchqueue/issues"
+
+[tool.setuptools]
+license-files = ["LICENSE"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+target-version = ["py39"]
