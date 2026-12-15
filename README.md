@@ -14,6 +14,15 @@ failure. To sum up, a lib aims to make queues of functions efficiently.
 - Safe handling of unpicklable callables: they are transparently routed to
   the thread pool.
 
+## Install
+
+For most of users, type in your console:
+```bash
+pip install marchqueue
+```
+
+For contributors, see [DEVELOP.md](./DEVELOP.md)
+
 ## Usage
 
 ```python
@@ -43,6 +52,7 @@ queue.shutdown()
 marchqueue/
 ├── LICENSE
 ├── README.md
+├── DEVELOP.md
 ├── pyproject.toml
 ├── test/
 └── src/
